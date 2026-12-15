@@ -75,3 +75,4 @@ CLAP hosting is enabled by default in 2026.2, and the plugin scanner checks both
 Tracktion and Retromod are trademarks of Tracktion Corporation. Windows 10 and Windows 11 are trademarks of Microsoft Corporation. Other product and plugin names referenced in release notes belong to their respective owners. Version numbers, dates, and feature details reflect the published release history of this software.
 
 <!-- m:e1c4841359 -->
+
